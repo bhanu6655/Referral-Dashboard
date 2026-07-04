@@ -30,6 +30,10 @@ Preview production build:
 npm run preview
 ```
 
+Email:    admin@example.com
+Password: admin123
+
+
 ## Environment
 - API base URLs and secrets should be provided via environment variables. Create a `.env` file in the project root for local overrides (this file is ignored by git).
 
